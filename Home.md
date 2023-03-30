@@ -26,5 +26,4 @@ When all above is done, and the flows have run, your device should now have some
 
 ![image](https://user-images.githubusercontent.com/10712631/228905706-ace171b9-1310-438a-bafc-c18af766b947.png)
 
-Then it's time to start creating flows that will react on triggers from the Power Of The Hour (POTH) device
-
+[Now it's time to configure the device setting to fit your needs.](https://github.com/kjeet90/homey-power-of-the-hour/wiki/Device-settings)
