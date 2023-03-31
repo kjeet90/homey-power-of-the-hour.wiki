@@ -43,7 +43,7 @@ Setting this value to for example 50, the app will not notify if you exceed the 
 If you don't want the flow card to trigger you can disable this setting. The limits and flow card can stay, but it will not trigger.
 
 ## Reset below (Wh)
-When the predicted notification has been triggered, and you start to reduce your consumption, it can reset the notification if your predicted consumption gets below this limit. This means you've reduced your consumption enough that you can turn your heating back on and still likely stay within your. If your predicted consumption then goes above the *Predicted consumption limit (Wh)* That will trigger again and you can reduce it once again. It's important to not have these two settings too close. In my own experience for staying within a 5000 Wh limit 4500 on *Predicted consumption limit (Wh)* and 3500 on *Reset below (Wh)* is workig very well.
+When the predicted notification has been triggered, and you start to reduce your consumption, it can reset the notification if your predicted consumption gets below this limit. This means you've reduced your consumption enough that you can turn your heating back on and still likely stay within your set limit. If your predicted consumption then goes above the *Predicted consumption limit (Wh)* That will trigger again and you can reduce it once again. It's important to not have these two settings too close. In my own experience for staying within a 5000 Wh limit 4500 on *Predicted consumption limit (Wh)* and 3500 on *Reset below (Wh)* is workig very well.
 
 ![image](https://user-images.githubusercontent.com/10712631/228913754-468ebfb6-29da-40c1-8b67-500262907df9.png)
 
