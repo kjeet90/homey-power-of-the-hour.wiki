@@ -53,7 +53,7 @@ If this is enabled it will trigger the reset card above when a new hour starts, 
 ## Transfer to next hour
 Enabling this lets the predicted consumption notification be active until it actually drops below the *Reset below (Wh)* limit, even if that means it has to follow to a new hour before dropping below.
 
-# Const notification
+# Cost notification
 *Coming soon, but it's basically the same as Consumption notification just for cost*
 
 # Prediction notification - cost
