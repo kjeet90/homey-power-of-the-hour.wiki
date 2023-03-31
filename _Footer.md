@@ -1,0 +1,1 @@
+Donations are very welcome! You can make donations [through paypal](https://www.paypal.com/paypalme/kjetilhaugland)
