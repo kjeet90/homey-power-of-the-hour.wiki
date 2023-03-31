@@ -26,7 +26,7 @@ If you don't want the flow card to trigger you can disable this setting. The lim
 
 ![image](https://user-images.githubusercontent.com/10712631/228910707-fd6334a5-bcab-4eed-a55b-c098e2fd3359.png)
 
-### Predicted consumption limit (Wh)
+## Predicted consumption limit (Wh)
 This is the estimated consumption limit your goal is to stay below. If you exceed this limit the following flow card will trigger, given that the time is between the *Earliest after (minutes)* and *Latest before (minutes)* and the *Notification enabled* is enabled, just the same as the *Consumption limit (Wh)*. The difference for this is that this is a prediction of what your total consumption by the end of the hour will be, based on your previous reported and current consumption is. This will give you the option to reduce your consumption before it's too late to go past your *Consumption limit (Wh)*.
 
 ![image](https://user-images.githubusercontent.com/10712631/228911500-c51a2351-33f5-4f29-95c5-973acf86a10f.png)
