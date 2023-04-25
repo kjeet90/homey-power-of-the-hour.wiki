@@ -1,12 +1,13 @@
+# Install the app
+Go to the [Homey app store](https://homey.app/en-us/app/no.kjeet90.powerofthehour/Power-of-the-hour) and install the app on your Homey
 # Add a device
-The first thing you need to do is to add a device from the application
+After the app is installed you need to add a device from the application
 
 ![image](https://user-images.githubusercontent.com/10712631/228904341-57f3d95d-63b4-4cc0-83f5-96a8e4d18218.png)
 
-After the device has been added it will look like this, but it won't do anything until we add flows.
+After the device has been added it will look like this, but it won't do anything until you add flows.
 
 ![image](https://user-images.githubusercontent.com/10712631/234362421-eeb05492-cb90-4d43-8fb3-fa6a4fa7979d.png)
-
 
 # Setting up required flows
 ## Consumption flow
