@@ -5,7 +5,7 @@ The first thing you need to do is to add a device from the application
 
 After the device has been added it will look like this, but it won't do anything until we add flows.
 
-![image](https://user-images.githubusercontent.com/10712631/228904654-1ec77473-449a-44de-b466-79a16c6deb1c.png)
+![image](https://user-images.githubusercontent.com/10712631/234362421-eeb05492-cb90-4d43-8fb3-fa6a4fa7979d.png)
 
 
 # Setting up required flows
@@ -22,7 +22,9 @@ If you also update the device with the power price, it will calculate cost based
 ## Device with values
 When all above is done, and the flows have run, your device should now have some values
 
-![image](https://user-images.githubusercontent.com/10712631/228905706-ace171b9-1310-438a-bafc-c18af766b947.png)
+![image](https://user-images.githubusercontent.com/10712631/234362249-f5ee8a6a-8cff-4aeb-8f62-34de42c37284.png)
+
+You can read more about the device capabilities [here](https://github.com/kjeet90/homey-power-of-the-hour/wiki/Device-capabilities).
 
 # Next step
 [Now it's time to configure the device setting to fit your needs.](https://github.com/kjeet90/homey-power-of-the-hour/wiki/Device-settings)
