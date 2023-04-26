@@ -63,7 +63,7 @@ This was the cost of your consumption in the previous hour. This is calculated b
 ## Power available - Consumption limit
 ![image](https://user-images.githubusercontent.com/10712631/234359479-62def064-564b-4840-8fa6-fe3e199583dd.png)
 
-Based on your previously reported and current consumption, this is how much power you can use continuously for the rest of the hour to just hit your [*Consumption limit*](https://github.com/kjeet90/homey-power-of-the-hour/wiki/Device-settings#consumption-limit-wh). If your consumption limit is set to 5000W and you have used 1000W after the first 30 minutes of the hour it means you have 4000W remaining for the last 30 minutes of this hour. Then you can continuously use 4000W / 0.5h = 8000W for the remaining half hour to still just reach your limit of 5000W. You will often notice this number increase the closer you get to the end of the hour, if you haven't exceeded your limit.
+Based on your previously reported and current consumption, this is how much power you can use continuously for the rest of the hour to just hit your [*Consumption limit*](https://github.com/kjeet90/homey-power-of-the-hour/wiki/Device-settings#consumption-limit-wh). If your consumption limit is set to 5000Wh and you have used 1000Wh after the first 30 minutes of the hour it means you have 4000Wh remaining for the last 30 minutes of this hour. Then you can continuously use 4000Wh / 0.5h = 8000W for the remaining half hour to still just reach your limit of 5000Wh. You will often notice this number increase the closer you get to the end of the hour, if you haven't exceeded your limit.
 
 ## Power available - Predicted consumption limit
 ![image](https://user-images.githubusercontent.com/10712631/234360763-666eec21-025d-4f87-8381-346de179eea6.png)
