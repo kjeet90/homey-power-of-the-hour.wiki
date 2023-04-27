@@ -11,7 +11,7 @@ After the device has been added it will look like this, but it won't do anything
 
 # Setting up required flows
 ## Consumption flow
-The next thing that is required is to add a flow to update the device with consumption, from e.g. a power meter. Here using a Tibber Pulse:
+The next thing that is required is to add a flow to update the device with consumption, from e.g. a power meter. It's **VERY IMPORTANT** that it updates as often as it possibly can. Failing to update often will result in incorrect values. Using a Tibber Pulse it should be set to the lowest possible, 5 seconds. Here is the required flow using a Tibber Pulse:
 
 ![image](https://user-images.githubusercontent.com/10712631/228904941-784b8197-e215-46d8-b4ca-b719e93ce4fd.png)
 
