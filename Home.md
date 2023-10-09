@@ -18,6 +18,8 @@ The next thing that is required is to add a flow to update the device with consu
 ## Price flow
 If you also update the device with the power price, it will calculate cost based on your consumption too.
 
+You need to use an app that can fetch the power price (e.g: [PBTH](https://homey.app/en-us/app/com.gruijter.powerhour/Power-by-the-Hour/)) and update the POTH device via a flow, like shown below.
+
 ![image](https://user-images.githubusercontent.com/10712631/228905451-4c47eea0-8a5a-4c79-95ec-04d248d37a40.png)
 
 ## Device with values
